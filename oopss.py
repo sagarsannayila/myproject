@@ -11,7 +11,7 @@
 # 		self.age = self.age+self.raise_agee
 # a1 = Myclass('sagar',25,'rentachintala')
 # a2 = Myclass('rajesh',55,'hyd')
-# a3 = Myclass('ramesh',67,'guntur')
+# a3 = Myclass('suresh',67,'guntur')
 # # print(a1.raise_age)
 # # print(a1.myfun())
 # # a1.raise_age()
